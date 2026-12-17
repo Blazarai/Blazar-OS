@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="data:," />
+<title>Blazar OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=DotGothic16&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div id="coreArt" aria-hidden="true"></div>
+
+<main id="desktop">
+  <nav id="icons" aria-label="桌面应用"></nav>
+
+  <button id="sponsor" type="button" aria-label="预留星球说明">
+    <span class="planet-slot"></span>
+  </button>
+
+  <section id="centre">
+    <p id="dateLine"></p>
+    <h1 id="clock" class="px" aria-label="当前时间"></h1>
+    <p id="greet"></p>
+    <p id="signal"></p>
+    <div id="searchWrap">
+      <form id="searchForm" role="search">
+        <button id="engineBtn" type="button" aria-haspopup="menu" aria-expanded="false"
+                aria-label="选择搜索引擎，当前 Google" title="选择搜索引擎">
+          <span class="engine-glyph px" id="engineGlyph" aria-hidden="true">G</span>
+          <span class="caret" aria-hidden="true">▾</span>
+        </button>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="搜索宇宙，或输入网址…" aria-label="搜索或输入网址" />
+        <button id="searchBtn" type="submit">出发</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="winLayer"></div>
+</main>
+
+<div id="engineMenu" hidden role="menu" aria-label="选择搜索引擎"></div>
+
+<div id="selectMenu" hidden role="menu" aria-label="选择"></div>
+
+<div id="startMenu" hidden role="menu" aria-label="开始菜单"></div>
+
+<footer id="taskbar">
+  <button id="startBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="开始菜单">
+    <span class="core-mini" aria-hidden="true"></span>
+    <span class="word px">BLAZAR&nbsp;OS</span>
+  </button>
+  <div id="chips" aria-label="已打开的窗口"></div>
+  <div id="tray">
+    <span id="traySignal"></span>
+    <span id="trayClock" class="px"></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
